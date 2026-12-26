@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19",
+  "versionCode": 20,
+  "versionName": "0.20",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "New pink and orange look, WD icon, fewer words, and blood pressure you can measure and match to the cuff in one place."
+  "notes": "If a watch face does not send, the app now says exactly why."
 }
