@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
+  "versionCode": 15,
+  "versionName": "0.15",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "The picture watch face can now show today's high and low. Screen time card removed. New About you card in Settings."
+  "notes": "Settings button is now a cog. The picture watch face can show today's high and low."
 }
