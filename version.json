@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21",
+  "versionCode": 22,
+  "versionName": "0.22",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Color legend under every sleep graph. A watch face that does not send now says why."
+  "notes": "New icon. Color legend under every sleep graph. A watch face that does not send now says why."
 }
