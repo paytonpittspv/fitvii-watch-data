@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
+  "versionCode": 17,
+  "versionName": "0.17",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Watch faces that show the live temperature are now listed first. Settings button is a cog."
+  "notes": "Faces with live temperature are listed first. Settings button is a cog. Update button sits right under Check for updates."
 }
