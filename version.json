@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
+  "versionCode": 9,
+  "versionName": "0.9",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "New home screen: log water there, and check heart rate, blood pressure and oxygen together."
+  "notes": "Water is now logged by the bottle."
 }
