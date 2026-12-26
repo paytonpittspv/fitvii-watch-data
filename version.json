@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.24",
+  "versionCode": 25,
+  "versionName": "0.25",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Updates are at the top of Settings. Sending a watch face no longer sticks at 100%. New icon. Sleep color legend."
+  "notes": "New: rose gold watch face with live temperature. Updates are at the top of Settings. Face sends no longer stick at 100%."
 }
