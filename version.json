@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
+  "versionCode": 13,
+  "versionName": "0.13",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "New \"About you\" card in Settings for age, height and weight. Goal bars for steps and water. Sleep data card and full screen night."
+  "notes": "Removed the screen time card this watch cannot use. New \"About you\" card in Settings. Goal bars for steps and water."
 }
