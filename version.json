@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
+  "versionCode": 8,
+  "versionName": "0.8",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "The watch reconnects by itself after a new face is sent."
+  "notes": "New home screen: log water there, and check heart rate, blood pressure and oxygen together."
 }
