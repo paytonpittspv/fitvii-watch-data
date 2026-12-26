@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
+  "versionCode": 11,
+  "versionName": "0.11",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "GateCam Live colors. New Sleep data card with numbers, a sleep stages graph, and a full screen view of the night."
+  "notes": "Goal bars for steps and water. Sleep data card with numbers, a sleep stages graph and a full screen night. GateCam Live colors."
 }
