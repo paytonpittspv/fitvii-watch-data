@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
+  "versionCode": 12,
+  "versionName": "0.12",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Goal bars for steps and water. Sleep data card with numbers, a sleep stages graph and a full screen night. GateCam Live colors."
+  "notes": "New \"About you\" card in Settings for age, height and weight. Goal bars for steps and water. Sleep data card and full screen night."
 }
