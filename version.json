@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
+  "versionCode": 19,
+  "versionName": "0.19",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Sleep graph now has a number for every hour and the time of each wake-up. Fixed a wrong Got up time."
+  "notes": "New pink and orange look, WD icon, fewer words, and blood pressure you can measure and match to the cuff in one place."
 }
