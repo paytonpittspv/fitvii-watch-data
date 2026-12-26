@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.28",
+  "versionCode": 29,
+  "versionName": "0.29",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Sleep: exact times of light, deep and awake under each hour bar."
+  "notes": "Water: big full-screen reminder on the watch. Sleep: exact times under each hour bar."
 }
