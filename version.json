@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
+  "versionCode": 16,
+  "versionName": "0.16",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Settings button is now a cog. The picture watch face can show today's high and low."
+  "notes": "Watch faces that show the live temperature are now listed first. Settings button is a cog."
 }
