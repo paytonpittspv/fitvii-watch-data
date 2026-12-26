@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.26",
+  "versionCode": 27,
+  "versionName": "0.27",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "New: two rose gold watch faces with live temperature. Updates are at the top of Settings. Face sends no longer stick at 100%."
+  "notes": "Blood pressure: cuff checks now add up and average. Two rose gold watch faces with live temperature."
 }
