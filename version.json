@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.30",
+  "versionCode": 31,
+  "versionName": "0.31",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Sleep: simpler hour bars, only deep and awake times are written out."
+  "notes": "Today: body check first, then water, sleep data and goals."
 }
