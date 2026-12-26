@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
+  "versionCode": 14,
+  "versionName": "0.14",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Removed the screen time card this watch cannot use. New \"About you\" card in Settings. Goal bars for steps and water."
+  "notes": "The picture watch face can now show today's high and low. Screen time card removed. New About you card in Settings."
 }
