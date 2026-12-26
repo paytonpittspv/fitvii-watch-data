@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
+  "versionCode": 18,
+  "versionName": "0.18",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Faces with live temperature are listed first. Settings button is a cog. Update button sits right under Check for updates."
+  "notes": "Sleep graph now has a number for every hour and the time of each wake-up. Fixed a wrong Got up time."
 }
