@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.33",
+  "versionCode": 34,
+  "versionName": "0.34",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Sleep: fewer repeated cards, awake/light/deep totals chart, night-by-night chart that slides. Water reminders back."
+  "notes": "Water reminders show on the watch only, not on the phone."
 }
