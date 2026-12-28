@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34",
+  "versionCode": 35,
+  "versionName": "0.35",
   "apk": "https://raw.githubusercontent.com/paytonpittspv/fitvii-watch-data/main/FitVII-Watch-Data.apk",
-  "notes": "Water reminders show on the watch only, not on the phone."
+  "notes": "Water: the watch's own full-screen reminder is back, like the original app."
 }
